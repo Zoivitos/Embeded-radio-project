@@ -1,0 +1,26 @@
+{
+  "1": {
+    "name": "Groove Salad",
+    "url": "http://stream.somafm.com/groovesalad"
+  },
+  "2": {
+    "name": "Deep Space One",
+    "url": "http://stream.somafm.com/deepspaceone"
+  },
+  "3": {
+    "name": "Secret Agent",
+    "url": "http://stream.somafm.com/secretagent"
+  },
+  "4": {
+    "name": "Sonic Universe",
+    "url": "http://stream.somafm.com/sonicuniverse"
+  },
+  "5": {
+    "name": "DEF CON",
+    "url": "http://stream.somafm.com/defcon"
+  },
+  "6": {
+    "name": "Indie op Rocks!",
+    "url": "http://stream.somafm.com/indiepop"
+  }
+}

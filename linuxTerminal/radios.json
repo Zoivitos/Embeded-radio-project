@@ -1,0 +1,18 @@
+{
+  "101ru": {
+    "stations_file": "radios_stations/101ru.json",
+    "script": "radios_script/101ru_radio.py"
+  },
+  "somafm": {
+    "stations_file": "radios_stations/somafm.json",
+    "script": "radios_script/somafm_radio.py"
+  },
+  "dfm": {
+    "stations_file": "radios_stations/dfm.json",
+    "script": "radios_script/dfm_radio.py"
+  },
+  "bandit": {
+    "stations_file": "radios_stations/bandit.json",
+    "script": "radios_script/bandit_radio.py"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "1": {
+    "name": "Electro",
+    "channel_id": 7
+  },
+  "2": {
+    "name": "Deep House",
+    "channel_id": 173
+  },
+  "3": {
+    "name": "Anime Music",
+    "channel_id": 421
+  },
+  "4": {
+    "name": "Bossa Nova",
+    "channel_id": 372
+  },
+  "5":{
+    "name": "DubStep",
+    "channel_id": 136
+  },
+  "6":{
+    "name": "Hit 2000'",
+    "channel_id": 435
+  },
+  "7":{
+    "name": "Jazz Rap",
+    "channel_id": 278
+  },
+  "8":{
+    "name": "Linkin Park",
+    "channel_id": 149
+  },
+  "9":{
+    "name": "Michael Jackson",
+    "channel_id": 52
+  },
+  "10":{
+    "name": "Neurofunk",
+    "channel_id": 415
+  },
+  "11":{
+    "name": "NRJ Club Dance",
+    "channel_id": 5
+  },
+  "12":{
+    "name": "NRJ Drum & Bass",
+    "channel_id": 6
+  },
+  "13":{
+    "name": "NRJ House",
+    "channel_id": 10
+  },
+  "14":{
+    "name": "NRJ House Slap",
+    "channel_id": 416
+  },
+  "15":{
+    "name": "NRJ Tech House",
+    "channel_id": 170
+  },
+  "16":{
+    "name": "NRJ Techno",
+    "channel_id": 18
+  },
+  "17":{
+    "name": "NRJ Trance",
+    "channel_id": 19
+  },
+  "18":{
+    "name": "NRJ Alternative",
+    "channel_id": 176
+  },
+  "19":{
+    "name": "Relax FM - lo-fi",
+    "channel_id": 358
+  },
+  "20":{
+    "name": "Relax FM - Smooth Jazz",
+    "channel_id": 31
+  },
+  "21":{
+    "name": "Russian Dance",
+    "channel_id": 17
+  },
+  "22":{
+    "name": "Swing",
+    "channel_id": 90
+  },
+  "23":{
+    "name": "The Prodigy",
+    "channel_id": 306
+  }
+
+}

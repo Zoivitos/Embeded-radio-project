@@ -1,0 +1,54 @@
+{
+  "1": {
+    "name": "Armin Van Buuren",
+    "streaming_link": "https://rusradio.hostingradio.ru/avburren96.aacp"
+  },
+  "2": {
+    "name": "Bass House",
+    "streaming_link": "https://rusradio.hostingradio.ru/basshouse96.aacp"
+  },
+  "3": {
+    "name": "Slap Bass",
+    "streaming_link": "https://rusradio.hostingradio.ru/slapbass96.aacp"
+  },
+  "4": {
+    "name": "Breakbeat",
+    "streaming_link": "https://rusradio.hostingradio.ru/breakbeat96.aacp"
+  },
+  "5": {
+    "name": "Avicii",
+    "streaming_link": "https://rusradio.hostingradio.ru/avicii96.aacp",
+    "metadata_url": "https://dfm.ru/online/avicii/stream"
+  },
+  "6": {
+    "name": "Calvin Harris",
+    "streaming_link": "https://rusradio.hostingradio.ru/harris96.aacp"
+  },
+  "7": {
+    "name": "Future Bass",
+    "streaming_link": "https://rusradio.hostingradio.ru/futurebass96.aacp"
+  },
+  "8": {
+    "name": "Psy Trance",
+    "streaming_link": "https://rusradio.hostingradio.ru/psytrance96.aacp"
+  },
+  "9": {
+    "name": "Skrillex",
+    "streaming_link": "https://rusradio.hostingradio.ru/skrillex96.aacp",
+    "metadata_url": "https://dfm.ru/online/skrillex/stream"
+  },
+  "10": {
+    "name": "Tech House",
+    "streaming_link": "https://rusradio.hostingradio.ru/techhouse96.aacp",
+    "metadata_url": "https://dfm.ru/online/techhouse/stream"
+  },
+  "11": {
+    "name": "Drum & Bass",
+    "streaming_link": "https://rusradio.hostingradio.ru/drum96.aacp"
+  },
+  "12": {
+    "name": "Daft Punk",
+    "streaming_link": "https://rusradio.hostingradio.ru/daftpunk96.aacp",
+    "metadata_url": "https://dfm.ru/online/daftpunk/stream"
+  }
+}
